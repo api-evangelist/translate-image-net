@@ -1,0 +1,28 @@
+aid: translate-image-net
+name: translate-image.net
+description: 'translate-image.net is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/translate-image-net/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-13'
+modified: '2026-12-13'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://translate-image.net
+- type: Documentation
+  url: https://translate-image.net/mcp-server
+x-submission-notes: 'Image text translation web tool with MCP server https://translate-image.net/mcp (OAuth
+  401); outreach@ family, Kin 12-12: list'
+x-submission-probe: root 200; fake 404; docs 200; oas 404; docsp 404; api 404; llms 200
