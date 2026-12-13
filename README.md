@@ -1,4 +1,4 @@
-# translate-image.net
+# Translate Image
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,103 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-translate-image.net is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://translate-image.net
+Translate Image provides an online tool that translates text embedded in images while preserving the original design, fonts, colors, and layout. Users can upload menus, signs, screenshots, or posters, select a target language, and receive the same image with translated text in place. The service supports up to 10 images per batch, offers various AI models (Nano Banana, GPT Image, Gemini), and includes credit‑based pricing plans for individuals and teams. It operates independently of Google or OpenAI and emphasizes privacy, with images not publicly shared.
+
+**Areas:** Company · ImageTranslation · AI · SaaS · Credits
+
+## Translate Image on APIs.io
+
+Everything profiled for Translate Image is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/translate-image-net/](https://apis.io/providers/translate-image-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Translate Image API](https://apis.io/apis/translate-image-net/translate-image-api/) — Translate Image offers an online tool to translate text in images via a web interface. The service provides a web UI but does not expose a public…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Translate Image Domain Security](https://apis.io/security/translate-image-net/translate-image-net-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Translate Image Plans Pricing](https://apis.io/plans/translate-image-net/translate-image-net-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://translate-image.net)
+- [Documentation](https://translate-image.net/mcp-server)
+- [Pricing](https://translate-image.net/pricing)
+- [Sign up](https://translate-image.net/sign-up?callbackUrl=%2F%23editor)
+- [Support](https://translate-image.net/support)
+- [Blog](https://translate-image.net/blog)
+- [Terms of service](https://translate-image.net/terms-of-service)
+- [Privacy policy](https://translate-image.net/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 21.2** — emerging · rubric 0.30.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 59.1 |
+
+**Agent readiness 21.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/translate-image-net/](https://apis.io/providers/translate-image-net/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Translate Image: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/translate-image-net/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
